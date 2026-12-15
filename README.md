@@ -6,17 +6,23 @@ I build web applications with **React, TypeScript, Python and Django**. I also u
 
 ## Interactive portfolios
 
-[![Encore — gold lettering on a red velvet stage curtain](https://raw.githubusercontent.com/faizangit123/Encore-_Faizan/main/encore/proof/desktop0.jpg)](https://github.com/faizangit123/Encore-_Faizan)
+**[Open Encore ↗](https://encorefaizan.vercel.app/)**　·　**[Open Aperture ↗](https://faizanportfolioaperture.vercel.app/)**
 
-**[Encore](https://github.com/faizangit123/Encore-_Faizan)** · Scroll through a theater, open a folding street and play notes as you cross the orchestra. I built the curtain and lettering as a single moving surface with custom shaders.
+[![Encore — gold lettering on a red velvet stage curtain](https://raw.githubusercontent.com/faizangit123/Encore-_Faizan/main/encore/proof/desktop0.jpg)](https://encorefaizan.vercel.app/)
 
-**[Aperture](https://github.com/faizangit123/F_Portfolio_Aperture)** · Explore five mechanical instruments. Drag to rotate a model or open the close-up controls to adjust its moving parts.
+**[Encore source](https://github.com/faizangit123/Encore-_Faizan)** · Scroll through a theater, open a folding street and play notes as you cross the orchestra. I built the curtain and lettering as a single moving surface with custom shaders.
+
+**[Aperture source](https://github.com/faizangit123/F_Portfolio_Aperture)** · Explore five mechanical instruments. Drag to rotate a model or open the close-up controls to adjust its moving parts.
 
 ## Full-stack projects
 
 - **[LearnVanta](https://github.com/faizangit123/LearnVanta-Platform)** lets students organize video lessons, take notes and resume where they left off. Built with React and Django REST Framework.
 - **[Remote Monitoring Portal](https://github.com/faizangit123/Remote-Monitoring-Portal)** streams Windows system metrics to a React dashboard through FastAPI and WebSockets, with role-based access.
 - **[SkillSync](https://github.com/faizangit123/SkillSync)** brings skills and projects into one workspace. It uses TypeScript, Django and PostgreSQL, with Docker and GitHub Actions for delivery.
+
+## Local AI
+
+**[NPC Forge](https://github.com/faizangit123/npc-forge)** uses Ollama to check dialogue drafts against game lore. [Watch the walkthrough](https://youtu.be/6mcwPZwesng) or explore the [browser interface](https://npc-forge-client.vercel.app/).
 
 ## How I work
 
