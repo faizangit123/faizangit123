@@ -1,125 +1,25 @@
-<!-- <div align="center">
+![Md Faizan · Full Stack Developer](./faizan.svg)
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Faizan;Full+Stack+Web+Developer;React.js+%C2%B7+Python+%C2%B7+Django+%C2%B7+Node.js;Building+dynamic+websites+with+GSAP" />
-</a>
+I build web applications with **React, TypeScript, Python and Django**. I also use Three.js and Web Audio to explore how movement and sound can guide people through a website.
 
-<p>
-  <img src="https://img.shields.io/badge/Open_to_Work-success?style=flat-square&logo=briefcase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Based_in-New_Delhi%2C_India-blue?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=faizangit123&label=Profile+views&color=38BDF8&style=flat-square" />
-</p>
+[Email me](mailto:faizanrock705@gmail.com) · [LinkedIn](https://in.linkedin.com/in/md-faizan-a90744238) · New Delhi, India
 
-<p>
-  <a href="mailto:faizanrock705@gmail.com"><img src="https://img.shields.io/badge/-faizanrock705@gmail.com-333?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="tel:+918076503952"><img src="https://img.shields.io/badge/-+91_8076503952-333?style=flat-square&logo=whatsapp&logoColor=white" /></a>
-  <a href="https://portfolio-five-pi-1kbxqgeljf.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-333?style=flat-square&logo=vercel&logoColor=white" /></a>
-</p>
+## Interactive portfolios
 
-</div>
+[![Encore — gold lettering on a red velvet stage curtain](https://raw.githubusercontent.com/faizangit123/Encore-_Faizan/main/encore/proof/desktop0.jpg)](https://github.com/faizangit123/Encore-_Faizan)
 
-<br/>
+**[Encore](https://github.com/faizangit123/Encore-_Faizan)** · Scroll through a theater, open a folding street and play notes as you cross the orchestra. I built the curtain and lettering as a single moving surface with custom shaders.
 
-## Tech Stack
+**[Aperture](https://github.com/faizangit123/F_Portfolio_Aperture)** · Explore five mechanical instruments. Drag to rotate a model or open the close-up controls to adjust its moving parts.
 
-<div align="center">
+## Full-stack projects
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,sass,materialui,python,django,mongodb,mysql,postgres,git,github,docker,figma,vscode,vercel,cpp&theme=dark" />
+- **[LearnVanta](https://github.com/faizangit123/LearnVanta-Platform)** lets students organize video lessons, take notes and resume where they left off. Built with React and Django REST Framework.
+- **[Remote Monitoring Portal](https://github.com/faizangit123/Remote-Monitoring-Portal)** streams Windows system metrics to a React dashboard through FastAPI and WebSockets, with role-based access.
+- **[SkillSync](https://github.com/faizangit123/SkillSync)** brings skills and projects into one workspace. It uses TypeScript, Django and PostgreSQL, with Docker and GitHub Actions for delivery.
 
-</div>
+## How I work
 
-<br/>
+I like to test the parts people notice first. Can someone open a project with a keyboard, rotate a phone without losing their place, or still read the page when 3D graphics are unavailable? The [Encore browser checks](https://github.com/faizangit123/Encore-_Faizan/blob/main/encore/tests/review.mjs) and [Aperture test suite](https://github.com/faizangit123/F_Portfolio_Aperture/blob/main/aperture/tests/check.mjs) cover those interactions.
 
-## Featured Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎥 [LearnVanta](https://github.com/faizangit123/LearnVanta-Platform)
-Video learning platform for Class 8–12 & college students. Structured curriculum, progress tracking, notes, playlists, smart search, dark mode.
-
-`React 18` `Vite` `Django` `DRF` `PostgreSQL` `Docker` `GitHub Actions`
-
-</td>
-<td width="50%" valign="top">
-
-### 📡 [Marco India](https://github.com/faizangit123/Marco-India)
-CCTV, signal & telecom business site — 6 service pages, JWT + Google OAuth, admin analytics dashboard, full SEO (OG, JSON-LD, Twitter Cards).
-
-`React` `Python` `Tailwind` `JWT + OAuth` `Recharts` `Vercel`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 [SkillSync](https://github.com/faizangit123/SkillSync)
-Developer progress tracker — skills, projects, milestones, analytics. API-first backend, Dockerized, CI/CD via GitHub Actions, GA4-powered insights.
-
-`React.js` `Django` `JWT` `Docker` `GA4`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 [Portfolio](https://portfolio-five-pi-1kbxqgeljf.vercel.app/)
-My personal portfolio — projects, resume and contact, built for speed and a clean first impression.
-
-`React` `Tailwind` `Vercel`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faizangit123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizangit123&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=faizangit123&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<br/>
-
-## Activity Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=faizangit123&theme=tokyo-night&hide_border=true" width="100%"/>
-</div>
-
-<br/>
-
-
-GitHub Metrics Dashboard
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/faizangit123/faizangit123/main/github-metrics.svg" width="700" alt="GitHub metrics dashboard" />
-</div>
-
-> Auto-regenerated every 6 hours by [`.github/workflows/metrics.yml`](.github/workflows/metrics.yml). Covers commit habits, isometric contribution calendar, PageSpeed scores, most-used languages, mastered topics and more — all in one image.
-
-<br/>
-
-## Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/faizangit123/faizangit123/output/github-contribution-grid-snake.svg" width="100%" alt="contribution snake"/>
-</div>
-
-<br/>
-
-<div align="center">
-
-### Let's build something
-
-<a href="mailto:faizanrock705@gmail.com"><img src="https://img.shields.io/badge/Email_me-38BDF8?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://portfolio-five-pi-1kbxqgeljf.vercel.app/"><img src="https://img.shields.io/badge/View_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-
-</div>
-
-<br/> -->
+[Get in touch](mailto:faizanrock705@gmail.com) if you’re working on an interactive website or a full-stack application.

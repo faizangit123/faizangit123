@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="340" viewBox="0 0 1400 340" role="img" aria-labelledby="title">
+<title id="title">Md Faizan · Full Stack Developer</title>
+<defs>
+ <linearGradient id="line" x1="0" x2="1"><stop stop-color="#162135"/><stop offset=".25" stop-color="#fd6241"/><stop offset=".58" stop-color="#ffaa66"/><stop offset=".8" stop-color="#ff593a"/><stop offset="1" stop-color="#d74752"/></linearGradient>
+ <radialGradient id="light" cx="75%" cy="50%" r="64%"><stop stop-color="#34202c"/><stop offset="1" stop-color="#0c1421"/></radialGradient>
+ <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.1" fill="#c5d2e5" opacity=".18"/></pattern>
+</defs>
+<rect width="1400" height="340" fill="url(#light)"/>
+<rect width="1400" height="340" fill="url(#dots)"/>
+<g stroke="url(#line)" stroke-width="2" fill="none">
+<path opacity="0.32" d="M 510 300 C 720 322 690 -164 945 80 S 1310 335 1490 67"/>
+<path opacity="0.37" d="M 510 303 C 724 317 696 -157 947 85 S 1308 326 1490 70"/>
+<path opacity="0.42" d="M 510 306 C 728 312 702 -150 949 90 S 1306 317 1490 73"/>
+<path opacity="0.46" d="M 510 309 C 732 307 708 -143 951 95 S 1304 308 1490 76"/>
+<path opacity="0.51" d="M 510 312 C 736 302 714 -136 953 100 S 1302 299 1490 79"/>
+<path opacity="0.56" d="M 510 315 C 740 297 720 -129 955 105 S 1300 290 1490 82"/>
+<path opacity="0.60" d="M 510 318 C 744 292 726 -122 957 110 S 1298 281 1490 85"/>
+<path opacity="0.64" d="M 510 321 C 748 287 732 -115 959 115 S 1296 272 1490 88"/>
+<path opacity="0.68" d="M 510 324 C 752 282 738 -108 961 120 S 1294 263 1490 91"/>
+<path opacity="0.72" d="M 510 327 C 756 277 744 -101 963 125 S 1292 254 1490 94"/>
+<path opacity="0.76" d="M 510 330 C 760 272 750 -94 965 130 S 1290 245 1490 97"/>
+<path opacity="0.79" d="M 510 333 C 764 267 756 -87 967 135 S 1288 236 1490 100"/>
+<path opacity="0.82" d="M 510 336 C 768 262 762 -80 969 140 S 1286 227 1490 103"/>
+<path opacity="0.85" d="M 510 339 C 772 257 768 -73 971 145 S 1284 218 1490 106"/>
+<path opacity="0.87" d="M 510 342 C 776 252 774 -66 973 150 S 1282 209 1490 109"/>
+<path opacity="0.89" d="M 510 345 C 780 247 780 -59 975 155 S 1280 200 1490 112"/>
+<path opacity="0.91" d="M 510 348 C 784 242 786 -52 977 160 S 1278 191 1490 115"/>
+<path opacity="0.92" d="M 510 351 C 788 237 792 -45 979 165 S 1276 182 1490 118"/>
+<path opacity="0.93" d="M 510 354 C 792 232 798 -38 981 170 S 1274 173 1490 121"/>
+<path opacity="0.94" d="M 510 357 C 796 227 804 -31 983 175 S 1272 164 1490 124"/>
+<path opacity="0.94" d="M 510 360 C 800 222 810 -24 985 180 S 1270 155 1490 127"/>
+<path opacity="0.94" d="M 510 363 C 804 217 816 -17 987 185 S 1268 146 1490 130"/>
+<path opacity="0.93" d="M 510 366 C 808 212 822 -10 989 190 S 1266 137 1490 133"/>
+<path opacity="0.92" d="M 510 369 C 812 207 828 -3 991 195 S 1264 128 1490 136"/>
+<path opacity="0.91" d="M 510 372 C 816 202 834 4 993 200 S 1262 119 1490 139"/>
+<path opacity="0.89" d="M 510 375 C 820 197 840 11 995 205 S 1260 110 1490 142"/>
+<path opacity="0.87" d="M 510 378 C 824 192 846 18 997 210 S 1258 101 1490 145"/>
+<path opacity="0.85" d="M 510 381 C 828 187 852 25 999 215 S 1256 92 1490 148"/>
+<path opacity="0.82" d="M 510 384 C 832 182 858 32 1001 220 S 1254 83 1490 151"/>
+<path opacity="0.79" d="M 510 387 C 836 177 864 39 1003 225 S 1252 74 1490 154"/>
+<path opacity="0.76" d="M 510 390 C 840 172 870 46 1005 230 S 1250 65 1490 157"/>
+<path opacity="0.72" d="M 510 393 C 844 167 876 53 1007 235 S 1248 56 1490 160"/>
+<path opacity="0.68" d="M 510 396 C 848 162 882 60 1009 240 S 1246 47 1490 163"/>
+<path opacity="0.64" d="M 510 399 C 852 157 888 67 1011 245 S 1244 38 1490 166"/>
+<path opacity="0.60" d="M 510 402 C 856 152 894 74 1013 250 S 1242 29 1490 169"/>
+<path opacity="0.56" d="M 510 405 C 860 147 900 81 1015 255 S 1240 20 1490 172"/>
+<path opacity="0.51" d="M 510 408 C 864 142 906 88 1017 260 S 1238 11 1490 175"/>
+<path opacity="0.46" d="M 510 411 C 868 137 912 95 1019 265 S 1236 2 1490 178"/>
+<path opacity="0.42" d="M 510 414 C 872 132 918 102 1021 270 S 1234 -7 1490 181"/>
+<path opacity="0.37" d="M 510 417 C 876 127 924 109 1023 275 S 1232 -16 1490 184"/>
+<path opacity="0.32" d="M 510 420 C 880 122 930 116 1025 280 S 1230 -25 1490 187"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<path fill="#ff8052" d="M72 59h58v7H72z"/>
+<text x="68" y="189" font-size="120" font-weight="700" letter-spacing="-6" fill="#fff6e6">Md Faizan</text>
+<text x="75" y="265" font-size="40" font-weight="500" letter-spacing="1" fill="#c4d6ed">Full Stack Developer</text>
+</g></svg>
